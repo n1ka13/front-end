@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="keywords" content="JavaScript, події, регулярні вирази, форма, валідація">
+  <meta name="description" content="Лабораторна робота №5 з курсу «Основи FE-технологій»: події JavaScript та перевірка форми регулярними виразами.">
+  <meta name="author" content="Дунаєва Вероніка Вадимівна">
+  <title>Дунаєва В.В., ІМ-42, ЛР №5, варіант 11</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Лабораторна робота №5</h1>
+
+  <h2>Завдання 1. Форма</h2>
+
+  <div class="task1">
+    <form id="form" novalidate>
+      <h3>Форма для заповнення</h3>
+
+      <div class="field">
+        <label for="name">ПІБ</label>
+        <input type="text" id="name" placeholder="Прізвище І.Б.">
+      </div>
+
+      <div class="field">
+        <label for="phone">Телефон</label>
+        <input type="text" id="phone" placeholder="(050)-123-45-67">
+      </div>
+
+      <div class="field">
+        <label for="faculty">Факультет</label>
+        <input type="text" id="faculty" placeholder="ФІОТ">
+      </div>
+
+      <div class="field">
+        <label for="birthday">Дата народження</label>
+        <input type="text" id="birthday" placeholder="13.11.2006">
+      </div>
+
+      <div class="field">
+        <label for="address">Адреса</label>
+        <input type="text" id="address" placeholder="м. Київ">
+      </div>
+
+      <button type="submit">Підтвердити</button>
+    </form>
+
+    <div id="result" hidden>
+      <h3>Введені дані</h3>
+      <p><b>ПІБ:</b> <span id="out-name"></span></p>
+      <p><b>Телефон:</b> <span id="out-phone"></span></p>
+      <p><b>Факультет:</b> <span id="out-faculty"></span></p>
+      <p><b>Дата народження:</b> <span id="out-birthday"></span></p>
+      <p><b>Адреса:</b> <span id="out-address"></span></p>
+    </div>
+  </div>
+
+  <h2>Завдання 2. Таблиця 6×6</h2>
+
+  <p>
+    <label for="palette">Колір для Click і dblClick:</label>
+    <input type="color" id="palette" value="#ff0000">
+  </p>
+
+  <table id="grid"></table>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

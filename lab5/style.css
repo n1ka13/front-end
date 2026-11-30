@@ -1,0 +1,73 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 20px 40px;
+}
+
+.task1 {
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+}
+
+#form {
+  width: 320px;
+}
+
+.field {
+  margin-bottom: 12px;
+  padding: 4px;
+}
+
+.field label {
+  display: block;
+  margin-bottom: 4px;
+}
+
+.field input {
+  width: 100%;
+  padding: 6px 8px;
+  font-size: 15px;
+  border: 2px solid #999999;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+.field.valid input {
+  border-color: #2e9e3f;
+}
+
+.field.invalid {
+  background-color: #ffe0e0;
+}
+
+.field.invalid input {
+  border-color: #e02020;
+}
+
+#form button {
+  width: 100%;
+  padding: 8px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+#result p {
+  margin: 6px 0;
+}
+
+#grid {
+  border-collapse: collapse;
+}
+
+#grid td {
+  width: 50px;
+  height: 50px;
+  border: 1px solid #555555;
+  text-align: center;
+  font-weight: bold;
+  user-select: none;
+}
+
+#grid td.target {
+  cursor: pointer;
+}
