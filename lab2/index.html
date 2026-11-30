@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="keywords" content="HTML5, CSS3, таблиця, rowspan, colspan, hover, position, transform">
+  <meta name="description" content="Лабораторна робота №2 з курсу «Основи FE-технологій»: таблиці в HTML5 та створення зображення засобами CSS3.">
+  <meta name="author" content="Дунаєва Вероніка Вадимівна">
+  <title>Дунаєва В.В., ІМ-42, ЛР №2, варіант 11</title>
+  <style>
+    .var-table {
+      width: 100%;
+      max-width: 900px;
+      border-collapse: separate;
+      border-spacing: 2px;
+      border: 2px outset #999999;
+      font-family: Arial, sans-serif;
+      text-align: center;
+    }
+
+    .c-wide {
+      width: 25%;
+    }
+
+    .c-narrow {
+      width: 12.5%;
+    }
+
+    .var-table td {
+      border: 2px inset #999999;
+      height: 40px;
+      padding: 6px;
+    }
+
+    .row-1 td {
+      background-color: #118f8f;
+      color: #000000;
+    }
+
+    .row-2 td {
+      background-color: #f5f511;
+      color: #1111f5;
+    }
+
+    .row-1:hover td {
+      background-color: #000000;
+      color: #118f8f;
+    }
+
+    .row-2:hover td {
+      background-color: #1111f5;
+      color: #f5f511;
+    }
+  </style>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Лабораторна робота №2</h1>
+
+  <h2>Завдання 1. Таблиця</h2>
+
+  <table class="var-table">
+    <colgroup>
+      <col class="c-wide"><col class="c-wide"><col class="c-wide">
+      <col class="c-narrow"><col class="c-narrow">
+    </colgroup>
+    <tbody class="row-1">
+      <tr>
+        <td colspan="2" rowspan="2">Дунаєва</td>
+        <td>Вероніка</td>
+        <td rowspan="2"></td>
+        <td rowspan="2"></td>
+      </tr>
+      <tr>
+        <td>Вадимівна</td>
+      </tr>
+    </tbody>
+    <tbody class="row-2">
+      <tr>
+        <td>ІМ-42</td>
+        <td rowspan="2">ЛР 2</td>
+        <td rowspan="2">11</td>
+        <td colspan="2" rowspan="2"></td>
+      </tr>
+      <tr>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>Завдання 2. Світлофор</h2>
+
+  <div class="pictures">
+    <figure>
+      <div class="tl-pos">
+        <div class="lamp red"></div>
+        <div class="lamp yellow"></div>
+        <div class="lamp green"></div>
+      </div>
+      <figcaption>1. position</figcaption>
+    </figure>
+
+    <figure>
+      <div class="tl-transform-wrap">
+        <div class="tl-transform">
+          <div class="lamp red"></div>
+          <div class="lamp yellow"></div>
+          <div class="lamp green"></div>
+        </div>
+      </div>
+      <figcaption>2. transform</figcaption>
+    </figure>
+  </div>
+
+</body>
+</html>

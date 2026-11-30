@@ -1,0 +1,97 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+
+.pictures {
+  display: flex;
+  gap: 80px;
+  align-items: flex-start;
+}
+
+figure {
+  margin: 0;
+  text-align: center;
+}
+
+figcaption {
+  margin-top: 12px;
+  font-weight: bold;
+}
+
+.lamp {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  border: 2px solid #333333;
+  box-sizing: border-box;
+}
+
+.red {
+  background-color: #ff0000;
+}
+
+.yellow {
+  background-color: #ffff00;
+}
+
+.green {
+  background-color: #00b050;
+}
+
+.tl-pos {
+  position: relative;
+  width: 90px;
+  height: 230px;
+  background-color: #d9d9d9;
+  border: 2px solid #333333;
+  border-radius: 14px;
+  box-sizing: border-box;
+}
+
+.tl-pos .lamp {
+  position: absolute;
+  left: 13px;
+}
+
+.tl-pos .red {
+  top: 10px;
+}
+
+.tl-pos .yellow {
+  top: 83px;
+}
+
+.tl-pos .green {
+  top: 156px;
+}
+
+.tl-transform-wrap {
+  width: 90px;
+  height: 230px;
+}
+
+.tl-transform {
+  display: flex;
+  align-items: center;
+  width: 230px;
+  height: 90px;
+  background-color: #d9d9d9;
+  border: 2px solid #333333;
+  border-radius: 14px;
+  box-sizing: border-box;
+  transform-origin: top left;
+  transform: translateX(90px) rotate(90deg);
+}
+
+.tl-transform .red {
+  transform: translateX(10px);
+}
+
+.tl-transform .yellow {
+  transform: translateX(23px);
+}
+
+.tl-transform .green {
+  transform: translateX(36px);
+}
