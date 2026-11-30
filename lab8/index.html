@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="keywords" content="HTML5, CSS3, верстка за зразком, адаптивний дизайн, stained glass">
+  <meta name="description" content="Лабораторна робота №8 з курсу «Основи FE-технологій»: верстка сайту за зразком (варіант 11) з адаптивним дизайном.">
+  <meta name="author" content="Дунаєва Вероніка Вадимівна">
+  <title>Дунаєва В.В., ІМ-42, ЛР №8, варіант 11</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#home" class="logo">
+        <svg class="logo__icon" viewBox="0 0 32 32" aria-hidden="true">
+          <path d="M16 2 L28 9 L28 23 L16 30 L4 23 L4 9 Z" fill="#f2559a"/>
+          <path d="M16 2 L16 30 M4 9 L28 23 M28 9 L4 23" stroke="#ffffff" stroke-width="1.6"/>
+        </svg>
+        <span>Glass Art</span>
+      </a>
+
+      <input type="checkbox" id="menu-toggle" class="menu-toggle">
+      <label for="menu-toggle" class="burger" aria-label="Меню">
+        <span></span><span></span><span></span>
+      </label>
+
+      <nav class="nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#offer">Shop</a>
+        <a href="#feedback">Feedback</a>
+        <a href="#process">Blog <span class="nav__arrow">&#8964;</span></a>
+        <a href="#faq">Elements</a>
+        <a href="#discount">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero" id="home">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <p class="hero__subtitle">Don't look further, this is handmade glass</p>
+          <h1 class="hero__title">Light that tells a story</h1>
+          <p class="hero__desc">Stained glass suncatchers and ornaments made by hand, piece by piece. Hang one on a window and watch the sunlight turn into colour.</p>
+          <a href="#offer" class="btn btn--white">Get started</a>
+        </div>
+        <div class="hero__image">
+          <img src="img/hero.jpg" alt="Stained glass hummingbird suncatcher on a window">
+        </div>
+      </div>
+    </section>
+
+    <section class="section offer" id="offer">
+      <div class="container">
+        <h2 class="section__title">What we Offer to our Customers</h2>
+        <p class="section__subtitle">Small pieces of glass that bring a lot of light.</p>
+
+        <div class="offer__grid">
+          <article class="offer__card">
+            <img src="img/offer-1.jpg" alt="Red stained glass deer ornament">
+            <h3>Christmas Ornaments</h3>
+            <p>Festive figures for the tree: deer, angels, little houses and stars made of coloured glass.</p>
+          </article>
+          <article class="offer__card">
+            <img src="img/offer-2.jpg" alt="Stained glass candle holder ornament">
+            <h3>Holiday Decor</h3>
+            <p>Bright seasonal pieces with tassels, beads and painted details for a cosy home.</p>
+          </article>
+          <article class="offer__card">
+            <img src="img/offer-3.jpg" alt="Stained glass snowy owl">
+            <h3>Birds &amp; Animals</h3>
+            <p>Owls, hummingbirds, puffins and other animals with hand-painted feathers and eyes.</p>
+          </article>
+          <article class="offer__card">
+            <img src="img/offer-4.jpg" alt="Stained glass puffin suncatcher">
+            <h3>Window Suncatchers</h3>
+            <p>Hang it on the window and the glass will glow with every ray of the sun.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="about__text">
+        <h2>We create stained glass <br>for every home</h2>
+        <p>Every piece is cut, soldered and painted by hand, so no two suncatchers are exactly the same. A small piece of glass can become a gift that people keep for years.</p>
+        <div class="about__features">
+          <div class="feature">
+            <svg class="feature__icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M6 3h12l4 6-10 12L2 9z M2 9h20 M9 3l3 18 3-18"/>
+            </svg>
+            <h3>Handmade Quality</h3>
+            <p>Each detail is made by hand from real coloured glass.</p>
+          </div>
+          <div class="feature">
+            <svg class="feature__icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M3 9c4-5 14-5 18 0l-3 3-3-2V8H9v2l-3 2z M7 13h10l2 7H5z M12 15.5a1.5 1.5 0 1 0 0.01 0"/>
+            </svg>
+            <h3>Great Support</h3>
+            <p>We help to choose a gift and answer all your questions.</p>
+          </div>
+        </div>
+      </div>
+      <div class="about__image">
+        <img src="img/about.jpg" alt="Couple looking at a stained glass hummingbird">
+      </div>
+    </section>
+
+    <section class="discount" id="discount">
+      <div class="container discount__inner">
+        <div class="discount__text">
+          <h2>Enjoy 25% Seasonal Discount!</h2>
+          <p>Holiday season is the best time to give light. Choose a stained glass gift for your family and friends.</p>
+          <a href="#offer" class="btn btn--white">Order now</a>
+        </div>
+        <form class="discount__form" id="contact-form" novalidate>
+          <h3>Get a free consultation</h3>
+          <input type="text" name="name" placeholder="Your name" aria-label="Your name">
+          <div class="discount__row">
+            <input type="tel" name="phone" placeholder="Phone" aria-label="Phone">
+            <input type="email" name="email" placeholder="Email" aria-label="Email">
+          </div>
+          <textarea name="message" rows="5" placeholder="Message" aria-label="Message"></textarea>
+          <p class="discount__status" id="form-status"></p>
+          <button type="submit" class="btn btn--violet">Send request</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="section process" id="process">
+      <div class="container">
+        <h2 class="section__title">Our Working Process</h2>
+        <p class="section__subtitle">From the first sketch to the finished suncatcher <br>every piece goes through four steps.</p>
+
+        <div class="process__steps">
+          <div class="step">
+            <div class="step__box">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l4-1 11-11-3-3L5 16z M14 7l3 3"/></svg>
+            </div>
+            <h3>Draw a sketch</h3>
+          </div>
+          <div class="step__arrow" aria-hidden="true"></div>
+          <div class="step">
+            <div class="step__box">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5z M3 12l9 5 9-5 M3 16l9 5 9-5"/></svg>
+            </div>
+            <h3>Cut the glass</h3>
+          </div>
+          <div class="step__arrow" aria-hidden="true"></div>
+          <div class="step">
+            <div class="step__box">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21c-3 0-5-2-5-4 0-3 5-4 5-4s5 1 5 4c0 2-2 4-5 4z M6 10a2 2 0 1 0 .01 0 M10 6a2 2 0 1 0 .01 0 M14 6a2 2 0 1 0 .01 0 M18 10a2 2 0 1 0 .01 0"/></svg>
+            </div>
+            <h3>Solder and paint</h3>
+          </div>
+          <div class="step__arrow" aria-hidden="true"></div>
+          <div class="step">
+            <div class="step__box">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 .01 0 M8 14c1 2 2.5 3 4 3s3-1 4-3 M9 9.5h.01 M15 9.5h.01"/></svg>
+            </div>
+            <h3>Ready to shine</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section faq" id="faq">
+      <div class="container">
+        <h2 class="section__title">Frequently Asked Questions</h2>
+        <p class="section__subtitle">Everything you need to know about stained glass.</p>
+
+        <div class="faq__list">
+          <details open>
+            <summary>How to hang a suncatcher</summary>
+            <p>Hang it on a window with a suction cup or a small hook. The best place is a window that gets direct sunlight for at least a few hours a day, so the colours of the glass light up.</p>
+          </details>
+          <details>
+            <summary>How to take care of it</summary>
+            <p>Wipe the glass with a soft dry or slightly damp cloth. Do not use abrasive cleaners, they can damage the paint and the solder lines.</p>
+          </details>
+          <details>
+            <summary>Can it be used outdoors</summary>
+            <p>Suncatchers are made for indoor use. Rain and frost can damage the paint, so it is better to keep them behind the window glass.</p>
+          </details>
+          <details>
+            <summary>Is it a good gift</summary>
+            <p>Yes! A stained glass ornament is a handmade gift that does not take much space and reminds of you every time the sun shines.</p>
+          </details>
+        </div>
+
+        <div class="skills">
+          <div class="skill">
+            <div class="skill__circle">
+              <svg viewBox="0 0 140 140" aria-hidden="true">
+                <circle class="skill__track" cx="70" cy="70" r="68"/>
+                <circle class="skill__bar" cx="70" cy="70" r="68" stroke-dasharray="423.0 427.3"/>
+              </svg>
+              <span>99%</span>
+            </div>
+            <p>Happy customers</p>
+          </div>
+          <div class="skill">
+            <div class="skill__circle">
+              <svg viewBox="0 0 140 140" aria-hidden="true">
+                <circle class="skill__track" cx="70" cy="70" r="68"/>
+                <circle class="skill__bar" cx="70" cy="70" r="68" stroke-dasharray="425.1 427.3"/>
+              </svg>
+              <span>99.5%</span>
+            </div>
+            <p>Safely delivered</p>
+          </div>
+          <div class="skill">
+            <div class="skill__circle">
+              <svg viewBox="0 0 140 140" aria-hidden="true">
+                <circle class="skill__track" cx="70" cy="70" r="68"/>
+                <circle class="skill__bar" cx="70" cy="70" r="68" stroke-dasharray="427.3 427.3"/>
+              </svg>
+              <span>100%</span>
+            </div>
+            <p>Handmade</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section feedback" id="feedback">
+      <div class="container">
+        <h2 class="section__title">Feedback from our clients</h2>
+        <p class="section__subtitle">Every review makes us happy and inspires <br>new stained glass ideas.</p>
+
+        <div class="feedback__slider" id="slider">
+          <article class="review">
+            <img src="img/avatar-4.jpg" alt="">
+            <p>I am so happy with my stained glass candle holder! The colours glow so warmly in the evening light, it became the heart of our holiday table.</p>
+            <h3>Olivia M.</h3>
+            <span>Candle holder</span>
+          </article>
+          <article class="review">
+            <img src="img/avatar-2.jpg" alt="">
+            <p>A wonderful gift! I bought the red deer for my mom and she was delighted. Beautiful work, every little detail is painted by hand.</p>
+            <h3>Anna K.</h3>
+            <span>Deer ornament</span>
+          </article>
+          <article class="review">
+            <img src="img/avatar-1.jpg" alt="">
+            <p>The goat with the star is the cutest ornament on our Christmas tree. My kids ask to hang it first every year.</p>
+            <h3>Sophie L.</h3>
+            <span>Goat ornament</span>
+          </article>
+          <article class="review">
+            <img src="img/avatar-5.jpg" alt="">
+            <p>The snowy owl looks even better in real life than in the photos. It hangs in my window and sparkles every sunny morning.</p>
+            <h3>Daniel R.</h3>
+            <span>Snowy owl</span>
+          </article>
+          <article class="review">
+            <img src="img/avatar-3.jpg" alt="">
+            <p>Carefully packed and arrived safe and sound. The puffin is so charming, I have already ordered two more as gifts.</p>
+            <h3>Emma T.</h3>
+            <span>Puffin suncatcher</span>
+          </article>
+        </div>
+
+        <div class="dots" id="dots"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
